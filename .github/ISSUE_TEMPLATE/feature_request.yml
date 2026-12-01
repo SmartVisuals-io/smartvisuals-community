@@ -1,0 +1,89 @@
+name: Feature request
+description: Something you would like a SmartVisuals visual to do.
+title: "[Request] "
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: visual
+    attributes:
+      label: Visual
+      options:
+        - AI Chatbot
+        - Area Chart
+        - Bar & Column
+        - Beeswarm
+        - Box Plot
+        - Bullet Chart
+        - Calendar Heatmap
+        - Candlestick
+        - Chord & Arc Diagram
+        - Circle Packing & Packed Bubble
+        - Cohort Retention
+        - Combo Chart
+        - Countdown
+        - Crosstab
+        - Data Freshness
+        - Date Slicer
+        - Distribution
+        - Flow Chart
+        - Funnel & Pyramid
+        - Gantt Chart
+        - Histogram
+        - KPI Weather
+        - Leaderboard
+        - Likert
+        - Line Chart
+        - Marimekko
+        - Metric & Driver Tree
+        - Network Graph
+        - News Ticker
+        - Newspaper
+        - NPS
+        - Org Chart
+        - Pareto Chart
+        - Part-to-Whole
+        - Pie & Donut
+        - Process Metro Map
+        - Radar Chart
+        - Radial Bar
+        - Range Slicer
+        - Receipt
+        - Ridgeline
+        - Risk Matrix
+        - Rose
+        - Sankey
+        - Scatter & Bubble
+        - Scoreboard
+        - Slope Chart
+        - Sparklines
+        - Split-Flap Board
+        - Stream & Ribbon
+        - Sunburst
+        - Survey Analysis
+        - Text Insights
+        - Time Series
+        - Timeline
+        - Tornado
+        - Trading Cards
+        - Tree Diagram & Mind Map
+        - Treemap
+        - Venn & UpSet
+        - Violin
+        - Waffle & Pictogram
+        - Waterfall & PVM
+        - Year in Review
+        - Several visuals / general
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What you would like to do
+      description: What you are trying to show, with which data, and why it matters to you.
+    validations:
+      required: true
+  - type: textarea
+    id: now
+    attributes:
+      label: How you do it today
+      description: A workaround, another visual or DAX you use now, if any.

@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Question or how-to
+    url: https://github.com/SmartVisuals-io/smartvisuals-community/discussions/categories/q-a
+    about: Ask in Discussions (Q&A); answers help the next person too.
+  - name: Documentation and FAQ
+    url: https://www.smartvisuals.io/support
+    about: Guides, troubleshooting and the full settings reference for every visual.
+  - name: Licences, trials and anything confidential
+    url: mailto:hello@smartvisuals.io
+    about: Write to the developer by e-mail; never post licence or report data here.

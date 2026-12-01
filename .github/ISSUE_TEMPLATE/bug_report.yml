@@ -1,0 +1,109 @@
+name: Bug report
+description: Something in a SmartVisuals visual does not work as described.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reporting it. Never attach confidential data; a screenshot with sample data is enough.
+  - type: dropdown
+    id: visual
+    attributes:
+      label: Visual
+      options:
+        - AI Chatbot
+        - Area Chart
+        - Bar & Column
+        - Beeswarm
+        - Box Plot
+        - Bullet Chart
+        - Calendar Heatmap
+        - Candlestick
+        - Chord & Arc Diagram
+        - Circle Packing & Packed Bubble
+        - Cohort Retention
+        - Combo Chart
+        - Countdown
+        - Crosstab
+        - Data Freshness
+        - Date Slicer
+        - Distribution
+        - Flow Chart
+        - Funnel & Pyramid
+        - Gantt Chart
+        - Histogram
+        - KPI Weather
+        - Leaderboard
+        - Likert
+        - Line Chart
+        - Marimekko
+        - Metric & Driver Tree
+        - Network Graph
+        - News Ticker
+        - Newspaper
+        - NPS
+        - Org Chart
+        - Pareto Chart
+        - Part-to-Whole
+        - Pie & Donut
+        - Process Metro Map
+        - Radar Chart
+        - Radial Bar
+        - Range Slicer
+        - Receipt
+        - Ridgeline
+        - Risk Matrix
+        - Rose
+        - Sankey
+        - Scatter & Bubble
+        - Scoreboard
+        - Slope Chart
+        - Sparklines
+        - Split-Flap Board
+        - Stream & Ribbon
+        - Sunburst
+        - Survey Analysis
+        - Text Insights
+        - Time Series
+        - Timeline
+        - Tornado
+        - Trading Cards
+        - Tree Diagram & Mind Map
+        - Treemap
+        - Venn & UpSet
+        - Violin
+        - Waffle & Pictogram
+        - Waterfall & PVM
+        - Year in Review
+        - Several visuals / general
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Visual version
+      description: Shown in the visual's About section or the format pane, for example 1.1.0.0.
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where do you see it?
+      multiple: true
+      options:
+        - Power BI Desktop
+        - Power BI Service (browser)
+        - Power BI mobile
+        - PDF / PowerPoint export or subscription
+        - Embedded report
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens
+      description: Steps to reproduce, what you expected and what you see.
+    validations:
+      required: true
+  - type: textarea
+    id: data
+    attributes:
+      label: Data shape
+      description: Which fields are bound to which wells, and roughly how many rows.
